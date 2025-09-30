@@ -1,0 +1,70 @@
+C:\Users\User\TaskFlow\node_modules\mongoose\lib\connection.js:825
+  const serverSelectionError = new ServerSelectionError();
+                               ^
+
+MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+    at Connection.openUri (C:\Users\User\TaskFlow\node_modules\mongoose\lib\connection.js:825:32)
+    at C:\Users\User\TaskFlow\node_modules\mongoose\lib\index.js:414:10
+    at C:\Users\User\TaskFlow\node_modules\mongoose\lib\helpers\promiseOrCallback.js:41:5
+    at new Promise (<anonymous>)
+    at promiseOrCallback (C:\Users\User\TaskFlow\node_modules\mongoose\lib\helpers\promiseOrCallback.js:40:10)
+    at Mongoose._promiseOrCallback (C:\Users\User\TaskFlow\node_modules\mongoose\lib\index.js:1290:10)
+    at Mongoose.connect (C:\Users\User\TaskFlow\node_modules\mongoose\lib\index.js:413:20)
+    at TaskFlowServer.initializeDatabase (C:\Users\User\TaskFlow\dist\server\app.js:57:14)
+    at new TaskFlowServer (C:\Users\User\TaskFlow\dist\server\app.js:21:10)
+    at Object.<anonymous> (C:\Users\User\TaskFlow\dist\server\app.js:111:12) {
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) {
+      'localhost:27017' => ServerDescription {
+        address: 'localhost:27017',
+        type: 'Unknown',
+        hosts: [],
+        passives: [],
+        arbiters: [],
+        tags: {},
+        minWireVersion: 0,
+        maxWireVersion: 0,
+        roundTripTime: -1,
+        lastUpdateTime: 4585482,
+        lastWriteDate: 0,
+        error: MongoNetworkError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+            at connectionFailureError (C:\Users\User\TaskFlow\node_modules\mongodb\lib\cmap\connect.js:387:20)
+            at Socket.<anonymous> (C:\Users\User\TaskFlow\node_modules\mongodb\lib\cmap\connect.js:310:22)
+            at Object.onceWrapper (node:events:634:26)
+            at Socket.emit (node:events:519:28)
+            at emitErrorNT (node:internal/streams/destroy:170:8)
+            at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+            at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+          cause: AggregateError [ECONNREFUSED]: 
+              at internalConnectMultiple (node:net:1134:18)
+              at afterConnectMultiple (node:net:1715:7) {
+            code: 'ECONNREFUSED',
+            [errors]: [Array]
+          },
+          [Symbol(errorLabels)]: Set(1) { 'ResetPool' }
+        },
+        topologyVersion: null,
+        setName: null,
+        setVersion: null,
+        electionId: null,
+        logicalSessionTimeoutMinutes: null,
+        primary: null,
+        me: null,
+        '$clusterTime': null
+      }
+    },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined
+}
+
+Node.js v22.20.0

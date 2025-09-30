@@ -1,0 +1,5 @@
+DB config.options: {"autoIndex":false,"maxPoolSize":10}
+DB resolved opts: {"autoIndex":false,"maxPoolSize":10,"useNewUrlParser":true,"useUnifiedTopology":true}
+TaskFlow server running on port 3000
+::1 - - [30/Sep/2025:07:53:03 +0000] "GET /health HTTP/1.1" 200 73 "-" "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.26100.6584"
+Database error: MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>TaskFlow</h1>
+    <div class="controls">
+      <button id="newTaskBtn">New Task</button>
+      <input id="searchInput" placeholder="Search tasks...">
+    </div>
+  </header>
+
+  <main>
+    <section id="taskList" class="task-list"></section>
+  </main>
+
+  <!-- Modal -->
+  <div id="taskModal" class="modal">
+    <div class="modal-content">
+      <button id="closeModal">Close</button>
+      <h2 id="modalTitle">Create New Task</h2>
+      <form id="taskForm">
+        <input id="taskTitle" name="title" placeholder="Title" required>
+        <textarea id="taskDescription" name="description" placeholder="Description"></textarea>
+        <select id="taskPriority" name="priority">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+          <option value="critical">Critical</option>
+        </select>
+        <select id="taskStatus" name="status">
+          <option value="pending" selected>Pending</option>
+          <option value="in-progress">In Progress</option>
+          <option value="completed">Completed</option>
+          <option value="cancelled">Cancelled</option>
+        </select>
+        <input id="taskDueDate" name="dueDate" type="date">
+        <input id="taskEstimatedHours" name="estimatedHours" type="number" min="0" max="1000" placeholder="Estimated hours">
+        <input id="taskTags" name="tags" placeholder="Tags, comma separated">
+        <button type="submit">Save</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="loading" class="hidden">Loading...</div>
+
+  <script src="dist/client/app.js"></script>
+</body>
+</html>

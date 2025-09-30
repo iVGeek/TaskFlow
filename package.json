@@ -1,0 +1,31 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "description": "Advanced Task Management System",
+  "main": "dist/server/app.js",
+  "scripts": {
+    "start": "node dist/server/app.js",
+    "dev": "gulp",
+    "build": "gulp clean scripts",
+    "test": "mocha --compilers coffee:coffee-script/register test/**/*.coffee"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "mongoose": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "helmet": "^4.6.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "coffeescript": "^2.7.0",
+    "gulp": "^4.0.2",
+    "gulp-coffee": "^3.0.3",
+    "gulp-uglify": "^3.0.2",
+    "gulp-concat": "^2.6.1",
+    "gulp-clean": "^0.4.0",
+    "gulp-nodemon": "^2.5.0",
+    "gulp-livereload": "^4.0.2",
+    "mocha": "^9.0.0"
+  }
+}
